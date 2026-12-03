@@ -1,7 +1,5 @@
 # 🌍 Dashboard Interactivo: Actividad Sísmica Global (1965–2016)
 
-[![Streamlit App](https://streamlit.io)](https://dashboard-sismos-unad-paulamartinez-ca3bwprtlmydxvnlumk7gd.streamlit.app/)
-
 ## Descripción del Proyecto
 Este proyecto transforma el Análisis Exploratorio de Datos (EDA) realizado sobre la actividad sísmica global en un producto digital interactivo y accesible para audiencias no técnicas. A través de una interfaz web dinámica desarrollada en Python y Streamlit, cualquier usuario o tomador de decisiones puede filtrar, explorar y comprender el comportamiento histórico de los movimientos telúricos más relevantes del planeta sin necesidad de conocimientos en programación o estadística avanzada.
 
